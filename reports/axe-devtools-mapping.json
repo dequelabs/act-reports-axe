@@ -7027,7 +7027,7 @@
             {
               "procedureName": "meta-viewport",
               "outcomes": [
-                "passed"
+                "failed"
               ]
             }
           ]
@@ -7042,7 +7042,7 @@
             {
               "procedureName": "meta-viewport",
               "outcomes": [
-                "passed"
+                "failed"
               ]
             }
           ]
